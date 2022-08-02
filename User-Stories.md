@@ -8,13 +8,7 @@
 
 # Product Listing & Information
 
-* C: As a logged-in user, I would like to be able to add an item to a collection folder I want.
-
 * R: As a user, I would like to be able to see all the items that are provided by the business. When I click on the detail page for a single item, I would like to see detailed information about the item.
-
-* U: As a logged-in User, I would like to be able to update the item favorite for myself and move it between collection folders.
-
-* D: As a logged-in User, I would like to be able to remove an item from my collection folder(s).
 
 # Review & Rating
 
