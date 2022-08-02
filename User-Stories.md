@@ -1,5 +1,3 @@
-# User Stories
-
 # Users
 
 C: As a new user, I would like to be able to sign up for an account so that I could place orders or leave reviews.
