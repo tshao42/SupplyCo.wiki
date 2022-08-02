@@ -1,1 +1,2 @@
-Welcome to the SupplyCo wiki!
+SupplyCo. is a shopping website that aims to provide a relatively good experience for the customers when shopping for products from a brand or a  specialized category of goods.
+Please click on the right sidebar for the wiki pages -->
