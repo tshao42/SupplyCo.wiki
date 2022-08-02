@@ -26,7 +26,7 @@ U: As a logged-in user, I would like to be able to edit my own review & change m
 
 D: As a logged-in user, I would like to be able to delete my own review & delete the rating.
 
-# Favorites
+# Collections
 
 C: As a logged-in user, I would like to mark the items I like. I would like to do so
 
