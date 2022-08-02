@@ -13,7 +13,7 @@
 ## Order (CRUD)
 * A user can place an order, update the order, view their order, and cancel their order.
 
-# Four Full Features
+## Four Full Features
 The following feature is what I think is necessary for a better experience. Adding a favorite/collection would be a good feature in my opinion.
 # Collections
 * A user can create collections, view what's in their collections, rename their collections, and delete their collections
