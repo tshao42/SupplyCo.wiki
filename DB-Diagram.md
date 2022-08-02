@@ -1,1 +1,1 @@
-![SupplyCo](https://user-images.githubusercontent.com/75456670/182294055-e8f046bb-2d32-4ab0-af83-f442e34e9efe.png)
+![SupplyCo  (1)](https://user-images.githubusercontent.com/75456670/182401720-34d51555-7795-441e-9a2d-a35dade037eb.png)
